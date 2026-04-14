@@ -1,0 +1,29 @@
+# ==============================================================================
+# SelfCheckGPT Replication + Qwen3.5-9B Extension
+# ==============================================================================
+# Установка для Windows + RTX 5080 (Blackwell):
+#
+# 1. Установить PyTorch с CUDA 12.8 (обязательно для RTX 5080):
+#    pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+#
+# 2. Установить остальные зависимости:
+#    pip install -r requirements.txt
+#
+# 3. Скачать модель spacy для разбиения на предложения:
+#    python -m spacy download en_core_web_sm
+#
+# Убедитесь, что установлен драйвер NVIDIA версии 570+ для RTX 5080.
+# ==============================================================================
+
+transformers>=4.45.0
+bitsandbytes>=0.43.3
+accelerate>=0.30.0
+datasets
+selfcheckgpt
+spacy
+scikit-learn
+matplotlib
+seaborn
+numpy
+pandas
+tqdm

@@ -1,0 +1,29 @@
+{
+  "gpt3_auc_pr": {
+    "SelfCheck-NLI": 0.9250409136846889,
+    "SelfCheck-BERTScore": 0.8192761930006247,
+    "SelfCheck-Ngram": 0.815419670966986
+  },
+  "qwen_mean_scores": {
+    "SelfCheck-NLI": 0.7054176184035258,
+    "SelfCheck-BERTScore": 0.6678898381298394,
+    "SelfCheck-Ngram": 4.896007955355578
+  },
+  "original_paper": {
+    "NonFactual": {
+      "SelfCheck-BERTScore": 0.8196,
+      "SelfCheck-Ngram (uni)": 0.8563,
+      "SelfCheck-NLI": 0.925
+    },
+    "MajorOnly": {
+      "SelfCheck-BERTScore": 0.749,
+      "SelfCheck-Ngram (uni)": 0.689,
+      "SelfCheck-NLI": 0.823
+    }
+  },
+  "spearman": {
+    "NLI": 0.7379563927393615,
+    "BERTScore": 0.5428613020517523,
+    "Ngram": 0.3507865943750323
+  }
+}
